@@ -1,0 +1,16 @@
+# Local config — contains your API key and private project list. NEVER commit.
+fleet_config.json
+
+# Local launchers / notes (kept on your machine, not published)
+启动仪表盘.bat
+打开为独立窗口.bat
+使用说明.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

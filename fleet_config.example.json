@@ -1,0 +1,12 @@
+{
+  "roots": [],
+  "focus": [],
+  "port": 8770,
+  "running_seconds": 40,
+  "stale_days": 2,
+  "summary_language": "en",
+  "api_enabled": true,
+  "api_base_url": "https://api.deepseek.com",
+  "api_key": "",
+  "api_model": "deepseek-chat"
+}
